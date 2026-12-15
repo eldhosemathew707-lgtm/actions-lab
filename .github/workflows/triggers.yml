@@ -1,0 +1,18 @@
+name: Triggers
+on:
+  push:
+    paths: ['**.py']
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      name:
+        description: Who to greet
+        default: world
+
+jobs:
+  show:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          echo "Event: ${{ github.event_name }}"
+          echo "Hello ${{ inputs.name || 'nobody (not a manual run)' }}"
