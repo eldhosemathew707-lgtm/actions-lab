@@ -1,6 +1,6 @@
 # GitHub Actions: 4-Hour Hands-On Plan
 
-**Level:** knows Git/GitHub, new to Actions. **Stack:** Node.js. **Setup:** free public repo, with no cloud accounts. Deploys go to GitHub Pages and GHCR.
+**Level:** knows Git/GitHub, new to Actions. **Stack:** Python (simple `app.py`, `unittest`, `build.py`; wherever the plan says `npm`/Jest/Node, use `python -m unittest`, `setup-python` and `pip`). **Setup:** free public repo, with no cloud accounts. Deploys go to GitHub Pages and GHCR.
 
 **Rule:** each module is about 10 min of reading and about 20 min of doing. Commit and push every workflow, then watch it run in the **Actions** tab.
 
